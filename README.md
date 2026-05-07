@@ -7,7 +7,7 @@ It helps businesses understand customer behavior and make data-driven marketing 
 
 ## 🌐 Live Demo
 
-👉 https://customer-segmentation-ml2.streamlit.app/ 
+👉 https://sctml2-a6zciya23rcfdpxpkxxkby.streamlit.app/
 
 ---
 
